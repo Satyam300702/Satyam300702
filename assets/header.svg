@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5d4"/>
+      <stop offset="1" stop-color="#9d4edd"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#7b2ff7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7b2ff7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.5">
+      <stop offset="0" stop-color="#00f5d4" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#00f5d4" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name { font: 800 72px 'Segoe UI', Arial, Helvetica, sans-serif; fill: url(#name); animation: rise 1.2s ease-out both; }
+      .role { font: 600 24px 'Segoe UI', Arial, Helvetica, sans-serif; fill: #ffffff; animation: rise 1.6s ease-out both; }
+      .tags { font: 500 18px 'Courier New', monospace; fill: #00f5d4; animation: rise 2s ease-out both; }
+      .line { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 2.2s ease-out 0.4s forwards; }
+      .dot { animation: pulse 3s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+    </style>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#glow1)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#glow2)"/>
+  <circle class="dot" cx="90" cy="60" r="3" fill="#00f5d4"/>
+  <circle class="dot" cx="910" cy="70" r="4" fill="#9d4edd" style="animation-delay:1s"/>
+  <circle class="dot" cx="860" cy="240" r="3" fill="#00f5d4" style="animation-delay:2s"/>
+  <circle class="dot" cx="140" cy="250" r="4" fill="#9d4edd" style="animation-delay:1.5s"/>
+  <text class="name" x="500" y="130" text-anchor="middle">Satyam Kumar</text>
+  <line class="line" x1="240" y1="152" x2="760" y2="152" stroke="url(#name)" stroke-width="3" stroke-linecap="round"/>
+  <text class="role" x="500" y="198" text-anchor="middle">AI / ML Developer</text>
+  <text class="tags" x="500" y="240" text-anchor="middle">LLMs  •  RAG  •  Agentic AI  •  Computer Vision</text>
+</svg>
